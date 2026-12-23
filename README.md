@@ -2,6 +2,14 @@
 
 Download the photos and videos that are already available in your OnlyFans account: a download button on every post, full per-creator backup, and Widevine DRM support. Everything runs locally in your browser — no accounts, no telemetry.
 
+## Screenshots
+
+| Download button on a post | Chat gallery |
+|---|---|
+| ![Download button](docs/post-button.svg) | ![Chat gallery](docs/gallery.svg) |
+
+![Creator picker](docs/creator-picker.svg)
+
 ## Features
 
 - **Download button everywhere** — posts, messages, chat gallery, profile grid and Purchased, with a per-item menu.
